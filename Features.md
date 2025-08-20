@@ -1,4 +1,4 @@
-# Planned Features — Playlist Master & Mixtape Watch Together
+# Planned Features — Mixtape Master & Mixtape Watch Together
 
 Organized by platform for clarity and future planning.
 
